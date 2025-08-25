@@ -1,0 +1,79 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: content-box;
+}
+
+.first{
+    margin: 20px 0px;
+    background-color: lightyellow;
+
+}
+
+.f1{
+    padding: 10px 10px;
+    /* margin: 20px 0px; */
+    font-style: italic;
+}
+
+.f2{
+    padding: 10px 10px;
+    /* margin: 20px 0px; */
+    font-style: italic;
+
+}
+.f3{
+    padding: 10px 10px;
+    /* margin: 20px 0px; */
+   font-style: italic;
+}
+
+.second{
+    margin: 20px 0px;
+    background-color: lightblue;
+
+}
+.s1{
+    padding: 10px 10px;
+
+}
+.s2{
+    padding: 10px 10px;
+}
+.s3{
+    padding: 10px 10px;
+
+}
+
+
+.third{
+    margin: 20px 0px;
+    background-color: lightgreen;
+}
+.t1{
+    padding: 10px 10px;
+    text-decoration: underline;
+}
+.t2{
+    padding: 10px 10px;
+    text-decoration: underline;
+}
+.t3{
+    padding: 10px 10px;
+    text-decoration: underline;
+}
+
+.fourth{
+    margin: 20px 0px;
+    background-color: lightcoral;
+}
+.f1{
+    padding: 10px 10px;
+    
+}
+.f2{
+    padding: 10px 10px;
+}
+.f3{
+    padding: 10px 10px;
+}

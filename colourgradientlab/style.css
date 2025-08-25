@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+body{
+    margin: 50px ;
+}
+h1{
+    text-align: center;
+    color: grey;
+}
+
+.box{
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    width: 300px;
+    border-radius: 10px 10px 10px 10px;
+    margin: 50px 10px;
+}
+
+.box1 {
+    background-image: linear-gradient(to right, rgb(94, 94, 217), rgb(73, 142, 198), rgb(76, 138, 214), rgb(156, 181, 229));
+}
+.box2 {
+    background-image: linear-gradient(45deg, pink, pink, white, pink, white);
+}
+
+.box3{
+    background-image: linear-gradient(65deg, rgb(185, 85, 102), pink, pink, pink);
+}
+
+.box4{
+    background-image: radial-gradient(rgb(206, 159, 102), rgb(244, 139, 156), yellow, pink);
+}
+.box5{
+    background-image: radial-gradient(ellipse ,yellow, green);
+}
+.box6{
+    background-image: conic-gradient(red, yellow, green, blue, red);
+}

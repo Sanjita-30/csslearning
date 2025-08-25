@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body{
+    height: auto;
+    background-attachment: scroll;
+} */
+
+.box{
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    width: 300px;
+    border-radius: 10px 10px 10px 10px;
+    margin: 10px;
+
+
+}
+
+.box1{
+    border-style:  solid;
+    border-color: blue;
+}
+
+.box2{
+    border-style:  dotted;
+    border-color: orangered;
+}
+.box3{
+    border-style:  dashed;
+    border-style:  greenyellow;
+}
+.box4{
+    border-color: violet;
+    border-style: double;
+}
+
+.box5{
+    border-color: red;
+    border-style: groove;
+}
+.box6{
+    border-color: gold;
+    border-style: ridge;
+}
+
+.box7{
+    border-color: aqua;
+    border-style: inset;
+}
+
+.box8{
+    border-color: palevioletred;
+    border-style: outset;
+}
+.box9{
+    /* border-width: 1px; */
+    border: 1px solid blueviolet;
+}
+.box10{
+    border: 5px solid orange;
+}
+.box11{
+    border:10px solid green;
+}
+.box12{
+    border:1px solid red;
+
+}
+.box13{
+    border: 2px solid #008080;
+}
+.box14{
+    border: 2px solid rgb(75, 0,130);
+}
+.box15{
+    border: 1px solid blue;
+    border-radius: 5px;
+}
+.box16{
+    border: 1px solid orange;
+    border-radius: 20px;
+}
+.box17{
+    border: 1px solid green;
+    border-radius: 50%;
+    /* border-style: ; */
+}
+.box18{
+    border: 3px dashed #8b5cf6;
+}
+.box19{
+    border-top: 5px solid red;
+
+}
+.box20{
+    border-right: 5px dotted yellow;
+}
+.box21{
+    border-bottom: 5px dashed cyan;
+}
+.box22{
+    border-left: 5px double pink;
+    /* border: 5px solid white; */
+}
+.box23{
+    border-top: 5px solid blue;
+    border-bottom: 5px dotted green;
+    border-left: 5px double violet;
+    border-right: 5px dashed orange;
+}
+.box24{
+    background-color: rgb(147, 174, 207);
+    color: blue;
+    font-size: 20px;
+    border: 3px dotted blue;
+}
+.box25{
+    background-color: rgb(207, 205, 147);
+    color: rgb(183, 124, 47);
+    font-size: 20px;
+    border: 3px solid orange;
+    
+}
+.box26{
+    background-color: rgb(204, 179, 143);
+    color: rgb(212, 136, 35);
+    font-size: 20px;
+    border: 3px solid orange;
+}
+
+.box27{
+     background-color: rgb(148, 93, 103);
+    color:rgb(122, 23, 41);
+    font-size: 20px;
+    border: 5px dashed rgb(222, 124, 141);
+}

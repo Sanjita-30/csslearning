@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    /* box-sizing: content-box; */
+    box-sizing: border-box;
+}
+
+.box{
+    height: 150px;width: 300px;
+    border: 3px solid black;
+  border-radius: 6px;
+  display: inline-block;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+
+.box1{
+    background-color: blue;
+    color: white;
+    font-size: 30px;
+    box-sizing: content-box;
+    margin-top: 10px;
+
+
+}
+
+/* .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+} */
+
+.box2{
+    background-color: green;
+    color: white;
+    font-size: 30px;
+    box-sizing: content-box;
+    margin-top: 10px;
+}
+
+.box3{
+    background-color: red;
+    color: white;
+    font-size: 30px;
+    box-sizing: content-box;
+    margin-top: 10px;
+}
+
+.box4{
+    background-image: url('https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg');
+    color: white;
+    font-size: 20px;
+    /* box-sizing: content-box; */
+    /* margin-top: 8px; */
+    background-size: cover;
+}
+
+.box5{
+    background-image: url('https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg');
+    color: white;
+    font-size: 20px;
+    box-sizing: content-box;
+    margin-top: 10px;
+    background-repeat: no-repeat;
+
+}
+
+.box6{
+    background-image: url('https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg');
+    color: white;
+    font-size: 20px;
+    box-sizing: content-box;
+    margin-top: 10px;
+    background-repeat: repeat-x;
+}

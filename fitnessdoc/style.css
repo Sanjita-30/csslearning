@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: white;
+    /* text-align: center; */
+    /* display: inline-block; */
+}
+header{
+    background-color: rgb(27, 157, 194);
+    height: 70px;
+}
+
+ img{
+     height: 40px;
+     width: 40px;
+     border-radius: 50px;
+     float: left;
+     margin: 10px 20px;
+}
+h1{
+    color:white;
+    clear: left;
+    font-size: 48px;
+    text-align: center;
+    position: relative;
+    bottom: 50px;
+}
+
+ .firstBox{
+    height: 250px;
+    /* width: 200px; */
+    width: 25%;
+    border: 2px solid rgb(27, 26, 26);
+    border-radius: 12px;
+   background-color:rgb(164, 195, 204) ;
+    /* padding: 10px; */
+     padding: 15px;
+    margin: 20px 20px;
+    box-shadow: 3px 3px 10px black;
+    /* float: right; */
+    /* display: inline-block; */
+
+}
+
+.firstBox ul{
+list-style: none;
+}
+
+.firstBox li{
+    margin: 10px 0px;
+}
+
+.firstBox a{
+    color: black;
+}
+
+
+.secondBox{
+    padding: 40px;
+    border-radius: 12px;
+    background-color: rgb(164, 195, 204);
+    width: 70%;
+    margin: 20px auto;
+    /* display: inline-block; */
+    box-shadow: 3px 3px 10px black;
+    border: 2px solid black;
+    /* float: left; */
+
+}
+
+.secondBox h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+
+}
+
+
+.subheading{
+    font-size: 15px;
+    color: brown;
+
+}
+
+.firstBox, .secondBox {
+    display: inline-block;
+    vertical-align: top;
+}
+
+
+
+footer{
+    background-color: rgb(27, 157, 194);
+    height: 50px;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 10px;
+
+}

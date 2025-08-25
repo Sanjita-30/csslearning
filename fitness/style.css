@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+body{
+    text-align: center;
+    margin: 0px auto;
+    /* background-color: darkgray; */
+    font-style: italic;
+    background-image: url(./background2.jpeg);
+    background-repeat: no-repeat;
+   background-size: cover;
+   /* background-attachment: scroll; */
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    float: left;
+    margin: 10px 10px;
+
+
+}
+
+h1{
+    margin: 50px 0px;
+    font-size: 80px;
+    clear: left;
+
+
+}
+
+.subheading{
+color:black;
+font-style:normal;
+}
+
+a{
+    height: 150px;
+    width: 200px;
+    margin: 10px;
+    border-radius: 30px 30px 30px 30px;
+    border: 1px solid black;
+    display: inline-block;
+    object-fit: fill;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    float: left;
+    border-radius: 30px;
+}
